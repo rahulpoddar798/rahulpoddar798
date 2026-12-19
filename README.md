@@ -17,24 +17,24 @@ I’m open to **software engineering**, **backend development** and **AI enginee
 ## GitHub activity
 
 <p align="center">
-<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://rahulpoddar798.github.io/GitGlyph/api/stats.svg" width="900" alt="GitHub contribution calendar, yearly contributions, commits and active days, public pull requests and repositories"></a>
+<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://gitglyph.vercel.app/api/stats?username=rahulpoddar798" width="900" alt="GitHub contribution calendar, yearly contributions, commits and active days, public pull requests and repositories"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://rahulpoddar798.github.io/GitGlyph/api/streak.svg" width="392" alt="All-time contributions, current streak and longest streak"></a>
-<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://rahulpoddar798.github.io/GitGlyph/api/languages.svg" width="392" alt="Language breakdown by bytes across my original public repositories"></a>
+<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://gitglyph.vercel.app/api/streak?username=rahulpoddar798" width="392" alt="All-time contributions, current streak and longest streak"></a>
+<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://gitglyph.vercel.app/api/languages?username=rahulpoddar798" width="392" alt="Language breakdown by bytes across my original public repositories"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://rahulpoddar798.github.io/GitGlyph/api/monthly.svg" width="392" alt="Contributions by month this year"></a>
-<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://rahulpoddar798.github.io/GitGlyph/api/activity.svg" width="392" alt="Recent commits in my public repositories, including forks"></a>
+<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://gitglyph.vercel.app/api/monthly?username=rahulpoddar798" width="392" alt="Contributions by month this year"></a>
+<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://gitglyph.vercel.app/api/activity?username=rahulpoddar798" width="392" alt="Recent commits in my public repositories, including forks"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://rahulpoddar798.github.io/GitGlyph/api/repos.svg" width="392" alt="Public repositories, originals, forks and stars"></a>
+<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://gitglyph.vercel.app/api/repos?username=rahulpoddar798" width="392" alt="Public repositories, originals, forks and stars"></a>
 </p>
 
-<p align="center"><sub>I built <a href="https://github.com/rahulpoddar798/GitGlyph">GitGlyph</a> to turn public GitHub activity into these SVG cards. &nbsp; · &nbsp; <a href="https://rahulpoddar798.github.io/GitGlyph/">View dashboard</a></sub></p>
+<p align="center"><sub>I built <a href="https://github.com/rahulpoddar798/GitGlyph">GitGlyph</a> to turn public GitHub activity into these SVG cards. &nbsp; · &nbsp; <a href="https://gitglyph.vercel.app/">View dashboard</a></sub></p>
 
 ## Problem solving
 
