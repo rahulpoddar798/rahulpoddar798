@@ -45,8 +45,6 @@ Computer Science Engineering student passionate about Backend Engineering, AI-dr
 
 Focused on **data structures and algorithms in C++**, exploring advanced problem-solving techniques and developing optimised solutions with an emphasis on time and space complexity.
 
-[Practice profile](https://leetcode.com/u/rahul_kumar000/)
-
 ## Tech stack
 
 <p align="center">
