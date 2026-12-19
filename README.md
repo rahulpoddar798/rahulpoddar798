@@ -10,7 +10,7 @@
 <a href="https://orcid.org/0009-0001-7931-2052"><img src="./assets/link-orcid.svg" width="92" alt="ORCID"></a>
 </p>
 
-I build **backend services** and **AI applications**. I like following a request from a TCP socket to a database query and figuring out where the time goes. I practice data structures and algorithms in **C++**.
+I build **backend systems and AI tools** with TypeScript and Python. [GitGlyph](https://github.com/rahulpoddar798/GitGlyph) powers the charts below, and [VedaAI](https://github.com/rahulpoddar798/VedaAI-A-Knowledge-Graph-Augmented-Multi-Agent-RAG-System-for-Trustworthy-Ayurvedic-Health-Guidance) helps people trace AI-generated answers back to their sources.
 
 I’m open to **software engineering**, **backend development** and **AI engineering** roles.
 
