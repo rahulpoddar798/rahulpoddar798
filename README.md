@@ -83,8 +83,11 @@ I practice data structures and algorithms in **C++** on [LeetCode](https://leetc
 
 <p align="center"><a href="https://atmos-weather-sepia.vercel.app/">Try Atmos</a> &nbsp; · &nbsp; <a href="https://github.com/rahulpoddar798?tab=repositories">Browse all repositories →</a></p>
 
-## What I’m learning
+## Currently Learning
 
-I’m studying **computer networks** and **operating systems** to understand how the applications I build work behind the scenes.
+- **Backend Engineering** — Building REST APIs with Node.js and Express.js, exploring database design, and applying system design principles to scalable backend architectures.
+- **Computer Science Fundamentals** — Strengthening my understanding of operating systems, computer networks, database management systems, and software engineering principles.
+- **AI Engineering** — Developing generative AI applications and experimenting with RAG architectures, knowledge graphs, multi-agent systems, and AI orchestration.
+- **Problem Solving** — Strengthening my understanding of advanced data structures and algorithms through competitive programming in C++.
 
 <p align="center"><strong>Get in touch</strong> &nbsp; · &nbsp; <a href="mailto:rahulpoddar798@gmail.com">rahulpoddar798@gmail.com</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/rahul-kumar-360224289/">LinkedIn</a></p>
