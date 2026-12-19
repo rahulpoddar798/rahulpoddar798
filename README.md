@@ -10,7 +10,7 @@
 <a href="https://orcid.org/0009-0001-7931-2052"><img src="./assets/link-orcid.svg" width="92" alt="ORCID"></a>
 </p>
 
-Hi, I’m Rahul. I learn by building things I can use, from a weather app to the API behind this profile. I’m looking for opportunities to work on **backend systems** and **AI applications**.
+Computer Science Engineering student passionate about Backend Engineering, AI-driven applications, and problem-solving. I build practical software solutions, explore multi-agent systems and Generative AI, and continuously deepen my understanding of scalable systems and software architecture.
 
 ## GitHub activity
 
