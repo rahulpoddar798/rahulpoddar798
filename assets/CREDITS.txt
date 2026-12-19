@@ -1,0 +1,2 @@
+Technology icons from Devicon (https://github.com/devicons/devicon, MIT, see DEVICON-LICENSE.txt) and Simple Icons (https://simpleicons.org/, CC0). Brand marks belong to their respective owners.
+The LeetCode cards use the public profile snapshot from 19 December 2026. GitHub cards are rendered separately by GitGlyph (https://github.com/rahulpoddar798/GitGlyph).

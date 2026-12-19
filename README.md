@@ -1,88 +1,94 @@
-<div align="center">
-
-<!-- Local Self-Hosted Banner (Zero External Downtime) -->
-<img src="./assets/banner.svg" alt="Rahul Poddar - Backend & Systems Engineer" width="100%" />
-
-<br/>
-
 <p align="center">
-  <code>Deterministic Clinical Graph Safety • Neo4j Aura</code> &nbsp;•&nbsp; 
-  <code>5-Agent Dialectical Debate Pipeline</code> &nbsp;•&nbsp; 
-  <code>High-Performance Backend Systems</code>
+<a href="https://github.com/rahulpoddar798"><img src="./assets/skyline.svg" width="900" alt="Rahul Poddar • Software Engineer • Backend systems and AI applications • Open to opportunities"></a>
 </p>
 
 <p align="center">
-  <a href="mailto:rahulpoddar798@gmail.com"><img src="https://img.shields.io/badge/Email-rahulpoddar798%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/rahulpoddar798" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://x.com/rahulpoddar798" target="_blank"><img src="https://img.shields.io/badge/Twitter-@rahulpoddar798-1DA1F2?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="https://github.com/rahulpoddar798"><img src="https://img.shields.io/badge/Status-Open%20To%20Opportunities-00C853?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/rahul-kumar-360224289/"><img src="./assets/link-linkedin.svg" width="116" alt="LinkedIn"></a>
+<a href="mailto:rahulpoddar798@gmail.com"><img src="./assets/link-gmail.svg" width="92" alt="Email"></a>
+<a href="https://leetcode.com/u/rahul_kumar000/"><img src="./assets/link-leetcode.svg" width="116" alt="LeetCode"></a>
+<a href="https://x.com/rahulpoddar798"><img src="./assets/link-x.svg" width="60" alt="X"></a>
+<a href="https://orcid.org/0009-0001-7931-2052"><img src="./assets/link-orcid.svg" width="92" alt="ORCID"></a>
 </p>
 
-</div>
+I build **backend services** and **AI applications**. I like following a request from a TCP socket to a database query and figuring out where the time goes. I practice data structures and algorithms in **C++**.
 
----
+I’m open to **software engineering**, **backend development** and **AI engineering** roles.
 
-### 👨‍💻 Executive Summary
+## GitHub activity
 
-- 🔬 **Engineering Focus**: Designing reliable backend architectures, high-performance distributed systems, and deterministic AI pipelines that eliminate hallucinations in domain-critical applications.
-- 🚀 **Flagship Engineering**: Architected **[VedaAI](https://github.com/rahulpoddar798/VedaAI-A-Knowledge-Graph-Augmented-Multi-Agent-RAG-System-for-Trustworthy-Ayurvedic-Health-Guidance)**, combining **Neo4j Aura Knowledge Graphs** (IMPPAT 2.0 dataset) with a **5-Agent Dialectical Debate Engine** (traversing multi-hop clinical contraindications in $<200\text{ ms}$).
-- 🧩 **Algorithmic Foundations**: Proficient in **C++ Data Structures & Algorithms**, systems programming, and competitive problem solving (TCS CodeVita, HackerRank Orchestrate).
-- 💼 **Open To**: Software Engineering, Backend Developer, and AI Engineering roles.
+<p align="center">
+<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://rahulpoddar798.github.io/GitGlyph/api/stats.svg" width="900" alt="GitHub contribution calendar, yearly contributions, commits and active days, public pull requests and repositories"></a>
+</p>
 
----
+<p align="center">
+<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://rahulpoddar798.github.io/GitGlyph/api/streak.svg" width="392" alt="All-time contributions, current streak and longest streak"></a>
+<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://rahulpoddar798.github.io/GitGlyph/api/languages.svg" width="392" alt="Language breakdown by bytes across my original public repositories"></a>
+</p>
 
-### 🛠️ Technical Stack & Tooling
+<p align="center">
+<a href="https://github.com/rahulpoddar798?tab=overview"><img src="https://rahulpoddar798.github.io/GitGlyph/api/monthly.svg" width="392" alt="Contributions by month this year"></a>
+<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://rahulpoddar798.github.io/GitGlyph/api/activity.svg" width="392" alt="Recent commits in my public repositories, including forks"></a>
+</p>
 
-| Category | Technologies & Frameworks |
-| :--- | :--- |
-| **Languages** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Backend & Cloud** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST-005571?style=flat-square) |
-| **Databases & Knowledge Graphs** | ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| **AI / GraphRAG & Agents** | ![GraphRAG](https://img.shields.io/badge/GraphRAG-Multi--Hop-orange?style=flat-square) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent-Debate%20Pipelines-blueviolet?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) |
-| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+<p align="center">
+<a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://rahulpoddar798.github.io/GitGlyph/api/repos.svg" width="392" alt="Public repositories, originals, forks and stars"></a>
+</p>
 
----
+<p align="center"><sub>I built <a href="https://github.com/rahulpoddar798/GitGlyph">GitGlyph</a> to turn public GitHub activity into these SVG cards. &nbsp; · &nbsp; <a href="https://rahulpoddar798.github.io/GitGlyph/">View dashboard</a></sub></p>
 
-### 🌟 Featured Highlights & Architectures
+## Problem solving
 
-#### 🌿 [VedaAI: Knowledge-Graph-Augmented Multi-Agent RAG System](https://github.com/rahulpoddar798/VedaAI-A-Knowledge-Graph-Augmented-Multi-Agent-RAG-System-for-Trustworthy-Ayurvedic-Health-Guidance)
-> *Overcoming probabilistic LLM hallucinations in clinical health guidance via deterministic graph constraints.*
-- **System Architecture**: Combines a **Neo4j Aura Knowledge Graph** (ingesting verified IMPPAT 2.0 clinical data) with a **5-Agent Dialectical Debate Pipeline**.
-- **Performance & Safety**: Sub-200ms multi-hop graph traversal for contraindication interception, achieving 0% fatal clinical escape on complex contraindications (*Ushna Virya* / heat collision checks).
-- **Core Stack**: `Neo4j Cypher`, `Node.js`, `GraphRAG`, `Multi-Agent Consensus`, `JavaScript`.
+<p align="center"><sub>LeetCode snapshot · 19 December 2026 &nbsp; · &nbsp; <a href="https://leetcode.com/u/rahul_kumar000/">Current results</a></sub></p>
 
-#### 🩺 [Heal-Smart AI: Intelligent Medical Assistant](https://github.com/rahulpoddar798/Heal-Smart-Powered-by-AI)
-> *AI-powered clinical guidance and smart health assistance platform.*
-- Patient triage and intelligent healthcare insights through structured conversational interfaces and evidence-backed retrieval.
-- **Core Stack**: `JavaScript`, `Node.js`, `AI APIs`, `RESTful Microservices`.
+<p align="center">
+<a href="https://leetcode.com/u/rahul_kumar000/"><img src="./assets/leetcode.svg" width="392" alt="301 LeetCode problems solved. 90 easy, 185 medium and 26 hard."></a>
+<a href="https://leetcode.com/u/rahul_kumar000/"><img src="./assets/practice.svg" width="392" alt="711 submissions and 152 active days over the past year. Longest streak 16 days. Contest rating 1460."></a>
+</p>
 
-#### 🛋️ [Advik / FORME Studio: Full-Stack Commerce Engine](https://github.com/rahulpoddar798/AdvikInteriorAndFurniture)
-> *Production-ready architectural furniture storefront with responsive client portal and commerce management.*
-- End-to-end type safety, modern UI components, structured relational schemas, and responsive checkout flows.
-- **Core Stack**: `TypeScript`, `React / Next.js`, `Node.js`, `PostgreSQL`.
+I use **C++** on [LeetCode](https://leetcode.com/u/rahul_kumar000/) to practice dynamic programming, backtracking and monotonic stacks.
 
-#### 🌦️ [Atmos Weather](https://github.com/rahulpoddar798/atmos-weather)
-> *Real-time meteorological analytics dashboard.*
-- Fast client-side rendering with dynamic climate forecasting and geolocation lookup.
-- **Core Stack**: `JavaScript`, `Weather APIs`, `TailwindCSS`.
+[TCS CodeVita · Season 14](https://github.com/rahulpoddar798/tcsCodeVita-Season-14-Ques) &nbsp; · &nbsp; [HackerRank Orchestrate · December](https://github.com/rahulpoddar798/hackerrank-orchestrate-december26/tree/main/code)
 
----
+## Tech stack
 
-### 📊 GitHub Activity & Metrics
+<p align="center">
+<img src="./assets/tools-0.svg" width="392" alt="Languages — C++ JavaScript TypeScript Python SQL">
+<img src="./assets/tools-1.svg" width="392" alt="Backend &amp; APIs — Node.js Express FastAPI REST">
+</p>
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=rahulpoddar798&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="Rahul's GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=rahulpoddar798&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" />
-</div>
+<p align="center">
+<img src="./assets/tools-2.svg" width="392" alt="Frontend — React Next.js Tailwind">
+<img src="./assets/tools-3.svg" width="392" alt="Databases — PostgreSQL MongoDB Neo4j SQLite Firebase">
+</p>
 
-<br/>
+<p align="center">
+<img src="./assets/tools-4.svg" width="392" alt="AI libraries &amp; APIs — LangChain LangGraph Gemini">
+<img src="./assets/tools-5.svg" width="392" alt="Developer tools — Git GitHub Docker Postman">
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=rahulpoddar798&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8" alt="GitHub Streak" />
-</div>
+## Featured projects
 
----
+<p align="center">
+<a href="https://github.com/rahulpoddar798/VedaAI-A-Knowledge-Graph-Augmented-Multi-Agent-RAG-System-for-Trustworthy-Ayurvedic-Health-Guidance"><img src="./assets/work-0.svg" width="392" alt="VedaAI — An experimental search tool for Ayurvedic sources. It links answers to records and flags gaps in the available evidence. Node.js   /   Neo4j   /   LangGraph"></a>
+<a href="https://github.com/rahulpoddar798/hackerrank-orchestrate-december26/tree/main/code"><img src="./assets/work-1.svg" width="392" alt="Campaign Agent — Allocates ad budgets across 30 campaigns, checks spending limits and proposes A/B tests when the evidence is inconclusive. Python   /   SQLite"></a>
+</p>
 
-<div align="center">
-  <sub>Crafted with precision by <strong>Rahul Poddar</strong> • Driven by Engineering Excellence</sub>
-</div>
+<p align="center">
+<a href="https://github.com/rahulpoddar798/Heal-Smart-Powered-by-AI"><img src="./assets/work-2.svg" width="392" alt="Heal-Smart AI — A conversational assistant for health questions that connects a JavaScript interface to Gemini and Firebase. JavaScript   /   Firebase   /   Gemini"></a>
+<a href="https://github.com/rahulpoddar798/AdvikInteriorAndFurniture"><img src="./assets/work-3.svg" width="392" alt="Advik Furniture — A responsive furniture storefront with product browsing, image carousels and a checkout interface built from reusable components. TypeScript   /   React   /   Tailwind CSS"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/rahulpoddar798/atmos-weather"><img src="./assets/work-4.svg" width="392" alt="Atmos Weather — A weather dashboard that pairs live forecasts with animated skies and lets users explore conditions in different locations. JavaScript   /   Weather APIs"></a>
+<a href="https://github.com/rahulpoddar798/tcsCodeVita-Season-14-Ques"><img src="./assets/work-5.svg" width="392" alt="CodeVita Archive — A collection of Season 14 problems, including Skyline, Continuous Niven Numbers and Smallest Multiple in Permuted Digits. TCS CodeVita   /   Season 14"></a>
+</p>
+
+<p align="center"><a href="https://atmos-weather-sepia.vercel.app/">Try Atmos</a> &nbsp; · &nbsp; <a href="https://github.com/rahulpoddar798?tab=repositories">Browse all repositories →</a></p>
+
+## What I’m learning
+
+- **Networking** — How a server identifies the right socket when thousands of clients send data.
+- **Operating systems** — How the kernel schedules threads when CPU cores are busy.
+- **Algorithms** — How the choice of a DP state changes which combinations get counted.
+
+<p align="center"><strong>Get in touch</strong> &nbsp; · &nbsp; <a href="mailto:rahulpoddar798@gmail.com">rahulpoddar798@gmail.com</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/rahul-kumar-360224289/">LinkedIn</a></p>
