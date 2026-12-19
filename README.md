@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/rahulpoddar798"><img src="./assets/skyline.svg" width="900" alt="Rahul Poddar • Software Engineer • Backend systems and AI applications • Open to opportunities"></a>
+<a href="https://github.com/rahulpoddar798"><img src="./assets/skyline.svg" width="900" alt="Rahul Poddar • Software Development • Backend systems and AI applications • Open to opportunities"></a>
 </p>
 
 <p align="center">
@@ -10,9 +10,7 @@
 <a href="https://orcid.org/0009-0001-7931-2052"><img src="./assets/link-orcid.svg" width="92" alt="ORCID"></a>
 </p>
 
-I build **backend systems and AI tools** with TypeScript and Python. [GitGlyph](https://github.com/rahulpoddar798/GitGlyph) powers the charts below, and [VedaAI](https://github.com/rahulpoddar798/VedaAI-A-Knowledge-Graph-Augmented-Multi-Agent-RAG-System-for-Trustworthy-Ayurvedic-Health-Guidance) helps people trace AI-generated answers back to their sources.
-
-I’m open to **software engineering**, **backend development** and **AI engineering** roles.
+Hi, I’m Rahul. I learn by building things I can use, from a weather app to the API behind this profile. I’m looking for opportunities to work on **backend systems** and **AI applications**.
 
 ## GitHub activity
 
@@ -34,7 +32,7 @@ I’m open to **software engineering**, **backend development** and **AI enginee
 <a href="https://github.com/rahulpoddar798?tab=repositories"><img src="https://gitglyph.vercel.app/api/repos?username=rahulpoddar798" width="392" alt="Public repositories, originals, forks and stars"></a>
 </p>
 
-<p align="center"><sub>I built <a href="https://github.com/rahulpoddar798/GitGlyph">GitGlyph</a> to turn public GitHub activity into these SVG cards. &nbsp; · &nbsp; <a href="https://gitglyph.vercel.app/">View dashboard</a></sub></p>
+<p align="center"><sub><a href="https://github.com/rahulpoddar798/GitGlyph">GitGlyph source code</a> &nbsp; · &nbsp; <a href="https://gitglyph.vercel.app/">View dashboard</a></sub></p>
 
 ## Problem solving
 
@@ -45,7 +43,7 @@ I’m open to **software engineering**, **backend development** and **AI enginee
 <a href="https://leetcode.com/u/rahul_kumar000/"><img src="./assets/practice.svg" width="392" alt="711 submissions and 152 active days over the past year. Longest streak 16 days. Contest rating 1460."></a>
 </p>
 
-I use **C++** on [LeetCode](https://leetcode.com/u/rahul_kumar000/) to practice dynamic programming, backtracking and monotonic stacks.
+I practice data structures and algorithms in **C++** on [LeetCode](https://leetcode.com/u/rahul_kumar000/).
 
 [TCS CodeVita · Season 14](https://github.com/rahulpoddar798/tcsCodeVita-Season-14-Ques) &nbsp; · &nbsp; [HackerRank Orchestrate · December](https://github.com/rahulpoddar798/hackerrank-orchestrate-december26/tree/main/code)
 
@@ -80,15 +78,13 @@ I use **C++** on [LeetCode](https://leetcode.com/u/rahul_kumar000/) to practice 
 
 <p align="center">
 <a href="https://github.com/rahulpoddar798/atmos-weather"><img src="./assets/work-4.svg" width="392" alt="Atmos Weather — A weather dashboard that pairs live forecasts with animated skies and lets users explore conditions in different locations. JavaScript   /   Weather APIs"></a>
-<a href="https://github.com/rahulpoddar798/tcsCodeVita-Season-14-Ques"><img src="./assets/work-5.svg" width="392" alt="CodeVita Archive — A collection of Season 14 problems, including Skyline, Continuous Niven Numbers and Smallest Multiple in Permuted Digits. TCS CodeVita   /   Season 14"></a>
+<a href="https://github.com/rahulpoddar798/tcsCodeVita-Season-14-Ques"><img src="./assets/work-5.svg" width="392" alt="CodeVita Archive — A collection of programming problems from TCS CodeVita Season 14 for practice and review."></a>
 </p>
 
 <p align="center"><a href="https://atmos-weather-sepia.vercel.app/">Try Atmos</a> &nbsp; · &nbsp; <a href="https://github.com/rahulpoddar798?tab=repositories">Browse all repositories →</a></p>
 
 ## What I’m learning
 
-- **Networking** — How a server identifies the right socket when thousands of clients send data.
-- **Operating systems** — How the kernel schedules threads when CPU cores are busy.
-- **Algorithms** — How the choice of a DP state changes which combinations get counted.
+I’m studying **computer networks** and **operating systems** to understand how the applications I build work behind the scenes.
 
 <p align="center"><strong>Get in touch</strong> &nbsp; · &nbsp; <a href="mailto:rahulpoddar798@gmail.com">rahulpoddar798@gmail.com</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/rahul-kumar-360224289/">LinkedIn</a></p>

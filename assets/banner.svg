@@ -64,12 +64,12 @@
 
   <!-- Primary Subtitle -->
   <text x="50" y="148" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">
-    Backend &amp; Systems Engineer <tspan fill="#38BDF8">•</tspan> Knowledge Graphs (Neo4j) <tspan fill="#38BDF8">•</tspan> Multi-Agent AI
+    Backend Development <tspan fill="#38BDF8">•</tspan> Databases <tspan fill="#38BDF8">•</tspan> AI Applications
   </text>
 
   <!-- Bottom Key Focus Accent -->
   <text x="50" y="180" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.5">
-    C++ DSA <tspan fill="#475569">|</tspan> Node.js &amp; TypeScript <tspan fill="#475569">|</tspan> GraphRAG Deterministic Clinical Safety <tspan fill="#475569">|</tspan> PostgreSQL
+    C++ <tspan fill="#475569">|</tspan> Node.js &amp; TypeScript <tspan fill="#475569">|</tspan> Python <tspan fill="#475569">|</tspan> PostgreSQL
   </text>
 
   <!-- Right Decorative Geometric Node Cluster (Graph Representation) -->
