@@ -36,16 +36,16 @@ Computer Science Engineering student passionate about Backend Engineering, AI-dr
 
 ## Problem solving
 
-<p align="center"><sub>LeetCode snapshot · 19 December 2026 &nbsp; · &nbsp; <a href="https://leetcode.com/u/rahul_kumar000/">Current results</a></sub></p>
+<p align="center"><sub>Snapshot · 19 December 2026 &nbsp; · &nbsp; <a href="https://leetcode.com/u/rahul_kumar000/">Current results</a></sub></p>
 
 <p align="center">
 <a href="https://leetcode.com/u/rahul_kumar000/"><img src="./assets/leetcode.svg" width="392" alt="301 LeetCode problems solved. 90 easy, 185 medium and 26 hard."></a>
 <a href="https://leetcode.com/u/rahul_kumar000/"><img src="./assets/practice.svg" width="392" alt="711 submissions and 152 active days over the past year. Longest streak 16 days. Contest rating 1460."></a>
 </p>
 
-I practice data structures and algorithms in **C++** on [LeetCode](https://leetcode.com/u/rahul_kumar000/).
+Focused on **data structures and algorithms in C++**, exploring advanced problem-solving techniques and developing optimised solutions with an emphasis on time and space complexity.
 
-[TCS CodeVita · Season 14](https://github.com/rahulpoddar798/tcsCodeVita-Season-14-Ques) &nbsp; · &nbsp; [HackerRank Orchestrate · December](https://github.com/rahulpoddar798/hackerrank-orchestrate-december26/tree/main/code)
+[Practice profile](https://leetcode.com/u/rahul_kumar000/) &nbsp; · &nbsp; [Problems](https://github.com/rahulpoddar798/tcsCodeVita-Season-14-Ques) &nbsp; · &nbsp; [Campaign&nbsp;Agent](https://github.com/rahulpoddar798/hackerrank-orchestrate-december26/tree/main/code)
 
 ## Tech stack
 
