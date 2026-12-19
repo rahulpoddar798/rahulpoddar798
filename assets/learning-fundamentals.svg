@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="184" viewBox="0 0 440 184" role="img" aria-labelledby="title description">
+  <title id="title">Computer Science Fundamentals</title>
+  <desc id="description">Studying operating systems, computer networks, and database management systems while applying software engineering principles in my projects.</desc>
+  <rect x=".5" y=".5" width="439" height="183" rx="14" fill="#121427" stroke="#303352"/>
+  <g transform="translate(386 15)" fill="none" stroke="#ffc482" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="5" width="22" height="22" rx="4"/>
+    <rect x="11" y="11" width="10" height="10" rx="1.5"/>
+    <path d="M10 1v4m6-4v4m6-4v4M10 27v4m6-4v4m6-4v4M1 10h4m-4 6h4m-4 6h4M27 10h4m-4 6h4m-4 6h4"/>
+  </g>
+  <path d="M21 60H419" stroke="#303352"/>
+  <rect x="21" y="58" width="22" height="4" rx="2" fill="#ffc482"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="20" y="39" font-size="21" font-weight="700" fill="#f7f6ff" textLength="333" lengthAdjust="spacingAndGlyphs">Computer Science Fundamentals</text>
+    <text font-size="18" fill="#b3bad6">
+      <tspan x="21" y="88">Studying operating systems, computer</tspan>
+      <tspan x="21" y="112">networks, and database management</tspan>
+      <tspan x="21" y="136">systems while applying software</tspan>
+      <tspan x="21" y="160">engineering principles in my projects.</tspan>
+    </text>
+  </g>
+</svg>

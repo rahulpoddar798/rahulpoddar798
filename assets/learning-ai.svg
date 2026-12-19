@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="184" viewBox="0 0 440 184" role="img" aria-labelledby="title description">
+  <title id="title">AI Engineering</title>
+  <desc id="description">Building generative AI applications with RAG and knowledge graphs while exploring how multi-agent systems coordinate tasks and evaluate evidence.</desc>
+  <rect x=".5" y=".5" width="439" height="183" rx="14" fill="#121427" stroke="#303352"/>
+  <g transform="translate(386 15)" fill="none" stroke="#6de3e5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 9v5m-4 7-4 3m12-3 4 3"/>
+    <circle cx="16" cy="5" r="4"/>
+    <circle cx="5" cy="26" r="4"/>
+    <circle cx="27" cy="26" r="4"/>
+    <circle cx="16" cy="18.5" r="4.5"/>
+  </g>
+  <path d="M21 60H419" stroke="#303352"/>
+  <rect x="21" y="58" width="22" height="4" rx="2" fill="#6de3e5"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="20" y="39" font-size="21" font-weight="700" fill="#f7f6ff">AI Engineering</text>
+    <text font-size="18" fill="#b3bad6">
+      <tspan x="21" y="88">Building generative AI applications with</tspan>
+      <tspan x="21" y="112">RAG and knowledge graphs while exploring</tspan>
+      <tspan x="21" y="136">how multi-agent systems coordinate</tspan>
+      <tspan x="21" y="160">tasks and evaluate evidence.</tspan>
+    </text>
+  </g>
+</svg>

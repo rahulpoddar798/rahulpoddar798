@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="184" viewBox="0 0 440 184" role="img" aria-labelledby="title description">
+  <title id="title">Problem Solving</title>
+  <desc id="description">Practicing competitive programming in C++ while exploring advanced data structures, algorithmic techniques, and trade-offs in time and space complexity.</desc>
+  <rect x=".5" y=".5" width="439" height="183" rx="14" fill="#121427" stroke="#303352"/>
+  <g transform="translate(386 15)" fill="none" stroke="#ff92bb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m9 8-8 8 8 8M23 8l8 8-8 8M19 3l-6 26"/>
+  </g>
+  <path d="M21 60H419" stroke="#303352"/>
+  <rect x="21" y="58" width="22" height="4" rx="2" fill="#ff92bb"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="20" y="39" font-size="21" font-weight="700" fill="#f7f6ff">Problem Solving</text>
+    <text font-size="18" fill="#b3bad6">
+      <tspan x="21" y="88">Practicing competitive programming in C++</tspan>
+      <tspan x="21" y="112">while exploring advanced data structures,</tspan>
+      <tspan x="21" y="136">algorithmic techniques, and trade-offs in</tspan>
+      <tspan x="21" y="160">time and space complexity.</tspan>
+    </text>
+  </g>
+</svg>

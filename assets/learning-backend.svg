@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="184" viewBox="0 0 440 184" role="img" aria-labelledby="title description">
+  <title id="title">Backend Engineering</title>
+  <desc id="description">Building REST APIs with Node.js and Express.js, implementing backend services, and designing database schemas for practical applications.</desc>
+  <rect x=".5" y=".5" width="439" height="183" rx="14" fill="#121427" stroke="#303352"/>
+  <g transform="translate(386 15)" fill="none" stroke="#bb9bff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="2" width="30" height="11" rx="3"/>
+    <rect x="1" y="19" width="30" height="11" rx="3"/>
+    <path d="M7 7.5h.5m4.5 0h.5M7 24.5h.5m4.5 0h.5M21 7.5h4M21 24.5h4"/>
+  </g>
+  <path d="M21 60H419" stroke="#303352"/>
+  <rect x="21" y="58" width="22" height="4" rx="2" fill="#bb9bff"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="20" y="39" font-size="21" font-weight="700" fill="#f7f6ff">Backend Engineering</text>
+    <text font-size="18" fill="#b3bad6">
+      <tspan x="21" y="88">Building REST APIs with Node.js and</tspan>
+      <tspan x="21" y="112">Express.js, implementing backend services,</tspan>
+      <tspan x="21" y="136">and designing database schemas</tspan>
+      <tspan x="21" y="160">for practical applications.</tspan>
+    </text>
+  </g>
+</svg>
