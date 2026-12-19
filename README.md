@@ -85,9 +85,9 @@ I practice data structures and algorithms in **C++** on [LeetCode](https://leetc
 
 ## Currently Learning
 
-- **Backend Engineering** — Building REST APIs with Node.js and Express.js, exploring database design, and applying system design principles to scalable backend architectures.
-- **Computer Science Fundamentals** — Strengthening my understanding of operating systems, computer networks, database management systems, and software engineering principles.
-- **AI Engineering** — Developing generative AI applications and experimenting with RAG architectures, knowledge graphs, multi-agent systems, and AI orchestration.
-- **Problem Solving** — Strengthening my understanding of advanced data structures and algorithms through competitive programming in C++.
+- **Backend Engineering** — Building REST APIs with Node.js and Express.js, implementing backend services, and designing database schemas for practical applications.
+- **Computer Science Fundamentals** — Studying operating systems, computer networks, and database management systems while applying software engineering principles in my projects.
+- **AI Engineering** — Building generative AI applications with RAG and knowledge graphs while exploring how multi-agent systems coordinate tasks and evaluate evidence.
+- **Problem Solving** — Practicing competitive programming in C++ while exploring advanced data structures, algorithmic techniques, and trade-offs in time and space complexity.
 
 <p align="center"><strong>Get in touch</strong> &nbsp; · &nbsp; <a href="mailto:rahulpoddar798@gmail.com">rahulpoddar798@gmail.com</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/rahul-kumar-360224289/">LinkedIn</a></p>
