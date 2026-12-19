@@ -10,9 +10,7 @@
 <a href="https://orcid.org/0009-0001-7931-2052"><img src="./assets/link-orcid.svg" width="92" alt="ORCID"></a>
 </p>
 
-## About me
-
-I’m Rahul, a software engineer focused on **backend systems and applied AI**. I build APIs with **Node.js and PostgreSQL** and use **C++** for competitive programming. I’m especially curious about how to keep services fast and reliable as traffic grows.
+I build **backend systems and AI tools** with TypeScript and Python. [GitGlyph](https://github.com/rahulpoddar798/GitGlyph) powers the charts below, and [VedaAI](https://github.com/rahulpoddar798/VedaAI-A-Knowledge-Graph-Augmented-Multi-Agent-RAG-System-for-Trustworthy-Ayurvedic-Health-Guidance) helps people trace AI-generated answers back to their sources.
 
 I’m open to **software engineering**, **backend development** and **AI engineering** roles.
 
