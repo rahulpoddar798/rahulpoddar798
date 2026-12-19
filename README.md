@@ -45,7 +45,7 @@ Computer Science Engineering student passionate about Backend Engineering, AI-dr
 
 Focused on **data structures and algorithms in C++**, exploring advanced problem-solving techniques and developing optimised solutions with an emphasis on time and space complexity.
 
-[Practice profile](https://leetcode.com/u/rahul_kumar000/) &nbsp; · &nbsp; [Problems](https://github.com/rahulpoddar798/tcsCodeVita-Season-14-Ques) &nbsp; · &nbsp; [Campaign&nbsp;Agent](https://github.com/rahulpoddar798/hackerrank-orchestrate-december26/tree/main/code)
+[Practice profile](https://leetcode.com/u/rahul_kumar000/)
 
 ## Tech stack
 
