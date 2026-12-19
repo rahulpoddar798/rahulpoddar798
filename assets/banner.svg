@@ -59,7 +59,7 @@
 
   <!-- Main Name Title -->
   <text x="50" y="112" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
-    Hi there, I'm <tspan fill="url(#accentGradient)">Rahul Poddar</tspan> 👋
+    Hi there, I'm <tspan fill="url(#accentGradient)">Rahul Kumar</tspan> 👋
   </text>
 
   <!-- Primary Subtitle -->

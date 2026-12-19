@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/rahulpoddar798"><img src="./assets/skyline.svg" width="900" alt="Rahul Poddar • Software Development • Backend systems and AI applications • Open to opportunities"></a>
+<a href="https://github.com/rahulpoddar798"><img src="./assets/skyline.svg" width="900" alt="Rahul Kumar • Software Development • Backend systems and AI applications • Open to opportunities"></a>
 </p>
 
 <p align="center">
