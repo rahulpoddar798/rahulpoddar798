@@ -36,11 +36,11 @@ Computer Science Engineering student passionate about Backend Engineering, AI-dr
 
 ## Problem solving
 
-<p align="center"><sub>Snapshot · 19 December 2026 &nbsp; · &nbsp; <a href="https://leetcode.com/u/rahul_kumar000/">Current results</a></sub></p>
+<p align="center"><sub><a href="https://leetcode.com/u/rahul_kumar000/">Current results</a></sub></p>
 
 <p align="center">
-<a href="https://leetcode.com/u/rahul_kumar000/"><img src="./assets/leetcode.svg" width="392" alt="301 LeetCode problems solved. 90 easy, 185 medium and 26 hard."></a>
-<a href="https://leetcode.com/u/rahul_kumar000/"><img src="./assets/practice.svg" width="392" alt="711 submissions and 152 active days over the past year. Longest streak 16 days. Contest rating 1460."></a>
+<a href="https://leetcode.com/u/rahul_kumar000/"><img src="https://gitglyph.vercel.app/api/leetcode?username=rahul_kumar000" width="392" alt="LeetCode problems solved by difficulty"></a>
+<a href="https://leetcode.com/u/rahul_kumar000/"><img src="https://gitglyph.vercel.app/api/practice?username=rahul_kumar000" width="392" alt="LeetCode submissions, active days, longest streak, contests and badges"></a>
 </p>
 
 Focused on **data structures and algorithms in C++**, exploring advanced problem-solving techniques and developing optimised solutions with an emphasis on time and space complexity.
